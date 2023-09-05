@@ -1,1 +1,1 @@
-Welcome to the osomemastodon wiki!
+# Welcome to the osomemastodon wiki!
