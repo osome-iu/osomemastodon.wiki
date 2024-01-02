@@ -191,6 +191,84 @@ Note
 2. The response includes lists of accounts, statuses, and hashtags. But only get populated accounts as we specifically select it.
 
 
+### 7. Accounts - Single Account by Id
+
+#### Overview
+
+This API endpoint retrieves account information from the Mastodon API based on the account ID and Mastodon instance name. You can access the official documentation from [here](https://docs.joinmastodon.org/methods/search/).
+
+#### Official API Endpoint
+
+`GET https://{mastodon_instance}/api/v1/accounts/{account_id} `
+
+Request
+
+* Headers
+1. Content-Type: application/json
+
+* Parameters
+1. mastodon_instance (string): The Mastodon instance name.
+2. account_id (string): The unique identifier for the Mastodon account.
+
+#### OSoMe API Endpoint
+`GET https://osome.iu.edu/api/account-search-by-id?mastodon_instance={mastodon_instance}&account_id={account_id} `
+
+Request
+
+* Headers
+1. Content-Type: application/json
+
+* Parameters
+1. mastodon_instance (string): The Mastodon instance name.
+2. account_id (string): The unique identifier for the Mastodon account.
+
+Note
+1. When retrieving some of the account information, there may be instances where certain data is not available or not returned by the Mastodon API.
+
+
+### 8. Get Hashtag metadata
+
+#### Overview
+This API endpoint retrieves account information from the Mastodon API based on the account ID and Mastodon instance name. You can access the official documentation from [here](https://docs.joinmastodon.org/methods/search/).
+
+### Official API Endpoint
+`GET https://{mastodon_instance}/api/v2/search?q={search_keyword}&type=hashtags `
+
+Request
+
+* Headers
+1. Content-Type: application/json
+
+* Parameters
+1. mastodon_instance (string): The Mastodon instance name.
+2. search_keyword (string): (Required) The search keyword.
+
+#### OSoMe API Endpoint
+This API endpoint for searching hashtag data through a hashtag keyword across multiple Mastodon instances. It accepts a JSON payload containing Mastodon instances and a search keyword.
+
+#### (POST Request)
+` curl -X POST -H "Content-Type: application/json" -d '{"keyword":"SEARCH_KEYWORD","instances":[{"name":"MASTODON_INSTANCE}}' "https://osome.iu.edu/tools/mastodon/api/search-hashtag-by-keyword" `
+
+Request
+
+* Headers
+1. Content-Type: application/json
+
+* Parameters
+1. mastodon_instances (array): List of Mastodon instances with their names.
+2. search_keyword (string): The search keyword.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
