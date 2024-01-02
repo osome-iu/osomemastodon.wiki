@@ -31,7 +31,7 @@ Request
 
 #### OSoMe API Endpoint
 
-GET https://osome.iu.edu/tools/mastodon/api/get-instance-data 
+`GET https://osome.iu.edu/tools/mastodon/api/get-instance-data`
 
 Request
 * Method : GET
