@@ -13,4 +13,22 @@
 7. Accounts - Single Account by Id
 8. Get Hashtag metadata
 
+1. Instance - Get Mastodon Instances API
+
+#### Overview
+
+The Mastodon Instances API provides a list of Mastodon instances based on specified criteria, including minimum active users, count, sorting, and authorization. You can access the official documentation from [here](https://instances.social/api/doc/).
+
+#### Official API Endpoint
+
+GET https://instances.social/api/1.0/instances/list 
+
+Request
+* Method : GET
+* URL : https://instances.social/api/1.0/instances/list
+* Headers:
+* Authorization: Bearer YOUR_API_KEY
+
+
+
 
