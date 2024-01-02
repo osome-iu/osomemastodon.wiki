@@ -21,7 +21,7 @@ The Mastodon Instances API provides a list of Mastodon instances based on specif
 
 #### Official API Endpoint
 
-GET https://instances.social/api/1.0/instances/list 
+`GET https://instances.social/api/1.0/instances/list `
 
 Request
 * Method : GET
