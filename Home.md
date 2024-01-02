@@ -40,6 +40,18 @@ Request
 Note
 Data is returned in JSON format.
 
+### 2. Status - Search by keyword API
+
+#### Overview
+The Search API provides a method to retrieve accounts, statuses, and hashtags based on a specified search keyword. In this API, we get the statuses results as a json format. You can access the official documentation from [here](https://docs.joinmastodon.org/methods/search/).
+
+### Official API Endpoint
+`GET https://{mastodon_instance}/api/v2/search?q={search_keyword}&type=statuses&resolve=true`
+
+
+
+
+
 
 
 
