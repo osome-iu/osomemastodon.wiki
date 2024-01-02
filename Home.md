@@ -48,6 +48,13 @@ The Search API provides a method to retrieve accounts, statuses, and hashtags ba
 ### Official API Endpoint
 `GET https://{mastodon_instance}/api/v2/search?q={search_keyword}&type=statuses&resolve=true`
 
+| Name | Type | Description |
+| --- | --- | --- | 
+| access_token | string | (Required) Bearer token for retrieving statuses. |
+| search_keyword | string | (Required) The search keyword. |
+
+
+
 
 
 
