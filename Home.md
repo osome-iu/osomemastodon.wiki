@@ -53,6 +53,22 @@ The Search API provides a method to retrieve accounts, statuses, and hashtags ba
 | access_token | string | (Required) Bearer token for retrieving statuses. |
 | search_keyword | string | (Required) The search keyword. |
 
+### Headers
+The following header must be included in the request:
+
+* Authorization :Bearer token for authentication
+
+` Authorization: Bearer {access_token}`
+
+Request Example (POST request)
+
+` curl --location 'https://{mastodon_instance}/api/v2/search?q={search_keyword}&type=statuses' --header 'Authorization: Bearer 'TOKEN' `
+
+Note
+
+* Ensure the provided access_token is a valid Bearer token.
+* The response includes lists of accounts, statuses, and hashtags. But only populated statuses as we specifically select it.
+
 
 
 
