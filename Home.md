@@ -128,6 +128,43 @@ This API endpoint retrieves public timeline statuses across multiple Mastodon in
 #### (POST Request)
 ` curl -X POST -H "Content-Type: application/json" -d '{"mastodon_instances":[{"name":"MASTODON_INSTANCE"}],"data_type":"TRUE/FALSE","limit_no":"LIMIT"}' "https://osome.iu.edu/tools/mastodon/api/timeline-statuses"` 
 
+#### Request
+* Headers
+1. Content-Type: application/json
+
+* Parameters
+1. mastodon_instances (array): List of Mastodon instances with their names.
+2. limit_no (integer): The maximum number of statuses to retrieve.
+3. data_type (boolean): Indicates whether to include local data (true/false). [true - Local data, false - Federated data]
+
+### 5. Status - Single status by Id API
+
+#### Overview
+This API method is used to search for statuses from a Mastodon instance based on a specific status Id. You can access the official documentation from [here](https://docs.joinmastodon.org/methods/statuses/#get).
+
+#### Official API Endpoint
+` GET https://{mastodon_instance}/api/v1/statuses/{status_id} `
+
+Request
+* Headers
+1. Content-Type: application/json
+
+* Parameters
+1. mastodon_instance : This should be replaced with the domain of the Mastodon instance you are working with (e.g., mastodon.social)
+2. status_Id (string): This should be replaced with the ID of the specific status you want to retrieve
+
+#### OSoMe API Endpoint
+` GET https://osome.iu.edu/tools/mastodon/api/search-status-by-id?status_id={STATUS_ID}&mastodon_instance={MASTODON_INSTANCE} `
+
+Request
+
+* Headers
+1. Content-Type: application/json
+
+* Parameters
+1. mastodon_instance (string): The Mastodon instance name.
+2. status_id : The mastodon specific status id you want to search.
+
 
 
 
