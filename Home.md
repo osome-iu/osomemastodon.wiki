@@ -182,7 +182,7 @@ Request
 1. mastodon_instance (string): The Mastodon instance name.
 2. account_id (string): The unique identifier for the Mastodon account.
 
-Request Example (POST request)
+##### Request Example (POST request)
 `curl --location 'https://{mastodon_instance}/api/v2/search?q={search_keyword}&type=accounts' --header 'Authorization: Bearer 'TOKEN' `
 
 Note
