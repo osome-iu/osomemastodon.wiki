@@ -165,6 +165,30 @@ Request
 1. mastodon_instance (string): The Mastodon instance name.
 2. status_id : The mastodon specific status id you want to search.
 
+### 6. Accounts - Search by keyword
+
+#### Overview
+
+This API retrieves account data from a Mastodon instance based on a search keyword. You can access the official documentation from [here](https://docs.joinmastodon.org/methods/search/).
+
+#### Official API Endpoint
+`GET https://{mastodon_instance}/api/v2/search?q={search_keyword}&type=accounts&resolve=true `
+
+Request
+* Headers
+1. Content-Type: application/json
+
+* Parameters
+1. mastodon_instance (string): The Mastodon instance name.
+2. account_id (string): The unique identifier for the Mastodon account.
+
+Request Example (POST request)
+`curl --location 'https://{mastodon_instance}/api/v2/search?q={search_keyword}&type=accounts' --header 'Authorization: Bearer 'TOKEN' `
+
+Note
+
+1. Ensure the provided access_token is a valid Bearer token.
+2. The response includes lists of accounts, statuses, and hashtags. But only get populated accounts as we specifically select it.
 
 
 
