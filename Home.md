@@ -89,6 +89,26 @@ Request
 3. data_type (boolean): Indicates whether to include local data (true/false).
 4. limit (integer): The maximum number of statuses to retrieve.
 
+#### OSoMe API Endpoint
+This API endpoint allows you to search public hashtag information through multiple Mastodon instances.
+
+`curl -X POST -H "Content-Type: application/json" -d '{"hashtag":"HASHTAG_NAME","mastodon_instances":[{"name":"MASTODON_INSTANCE"}],"data_type":"true/false","limit_no":"LIMIT_NO"}' "https://osome.iu.edu/tools/mastodon/api/hashtag-search" `
+
+Request
+
+* Headers
+1. Content-Type: application/json
+
+* Parameters
+1. mastodon_instances (array): List of Mastodon instances with their names.
+2. hashtag (string): The hashtag to fetch data for.
+3. data_type (boolean): Indicates whether to include local data (true/false).
+4. limit_no (integer): The maximum number of statuses to retrieve.
+
+### 4. Most recent for instance API
+
+
+
 
 
 
