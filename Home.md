@@ -107,6 +107,27 @@ Request
 
 ### 4. Most recent for instance API
 
+#### Overview
+This API endpoint retrieves public timeline statuses from a Mastodon instance. You can access the official documentation from [here](https://docs.joinmastodon.org/methods/timelines/#public).
+
+#### Official API Endpoint
+`GET https://{mastodon_instance}/api/v1/timelines/public?limit={limit}&local={data_type} `
+
+Request
+* Headers
+1. Content-Type: application/json
+
+* Parameters
+1. mastodon_instance (string): The Mastodon instance name.
+1. limit (integer): The maximum number of statuses to retrieve.
+1. data_type (boolean): Indicates whether to include local data (true/false). [true - Local data, false - Federated data]
+
+#### OSoMe API Endpoint
+This API endpoint retrieves public timeline statuses across multiple Mastodon instances. It accepts a JSON payload containing Mastodon instances and a search keyword.
+
+#### (POST Request)
+` curl -X POST -H "Content-Type: application/json" -d '{"mastodon_instances":[{"name":"MASTODON_INSTANCE"}],"data_type":"TRUE/FALSE","limit_no":"LIMIT"}' "https://osome.iu.edu/tools/mastodon/api/timeline-statuses"` 
+
 
 
 
