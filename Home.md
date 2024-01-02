@@ -37,6 +37,11 @@ Request
 * Method : GET
 * URL : https://osome.iu.edu/tools/mastodon/api/get-instance-data
 
+Note
+Data is returned in JSON format.
+
+
+
 
 
 
