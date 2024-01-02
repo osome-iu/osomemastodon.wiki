@@ -69,6 +69,26 @@ Note
 * Ensure the provided access_token is a valid Bearer token.
 * The response includes lists of accounts, statuses, and hashtags. But only populated statuses as we specifically select it.
 
+### 3. Status - Most recent by hashtag API
+
+#### Overview
+This API endpoint allows users to retrieve public hashtag information from a Mastodon instance. You can access the official documentation from [here](https://instances.social/api/doc/).
+
+
+#### Official API Endpoint
+`GET https://{mastodon_instance}/api/v1/timelines/tag/{hashtag}?limit={limit}&local={data_type} `
+
+Request
+
+* Headers
+Content-Type: application/json
+
+* Parameters
+mastodon_instance (string): The Mastodon instance name.
+hashtag (string): The hashtag to fetch data for.
+data_type (boolean): Indicates whether to include local data (true/false).
+limit (integer): The maximum number of statuses to retrieve.
+
 
 
 
