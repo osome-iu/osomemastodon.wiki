@@ -13,7 +13,7 @@
 7. Accounts - Single Account by Id
 8. Get Hashtag metadata
 
-1. Instance - Get Mastodon Instances API
+### 1. Instance - Get Mastodon Instances API
 
 #### Overview
 
