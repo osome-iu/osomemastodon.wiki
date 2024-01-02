@@ -29,6 +29,14 @@ Request
 * Headers:
 * Authorization: Bearer YOUR_API_KEY
 
+#### OSoMe API Endpoint
+
+GET https://osome.iu.edu/tools/mastodon/api/get-instance-data 
+
+Request
+* Method : GET
+* URL : https://osome.iu.edu/tools/mastodon/api/get-instance-data
+
 
 
 
