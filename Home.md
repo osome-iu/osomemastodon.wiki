@@ -81,13 +81,14 @@ This API endpoint allows users to retrieve public hashtag information from a Mas
 Request
 
 * Headers
-Content-Type: application/json
+1. Content-Type: application/json
 
 * Parameters
-mastodon_instance (string): The Mastodon instance name.
-hashtag (string): The hashtag to fetch data for.
-data_type (boolean): Indicates whether to include local data (true/false).
-limit (integer): The maximum number of statuses to retrieve.
+1. mastodon_instance (string): The Mastodon instance name.
+2. hashtag (string): The hashtag to fetch data for.
+3. data_type (boolean): Indicates whether to include local data (true/false).
+4. limit (integer): The maximum number of statuses to retrieve.
+
 
 
 
