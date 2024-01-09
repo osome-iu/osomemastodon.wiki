@@ -69,6 +69,21 @@ Note
 * Ensure the provided access_token is a valid Bearer token.
 * The response includes lists of accounts, statuses, and hashtags. But only populated statuses as we specifically select it.
 
+#### OSoMe API Endpoint
+The API endpoint facilitates the search for statuses across multiple Mastodon instances using a specified keyword.
+
+ `curl -X POST -H "Content-Type: application/json" -d '{"mastodon_instances":[{"name":"INSTANCE_NAME_1"},{"name":"INSTANCE_NAME_2"}],"keyword":"SEARCH_KEYWORD","access_tokens":["ACCESS_TOKEN_1","ACCESS_TOKEN_2"]}' "https://osome.iu.edu/tools/mastodon/api/search-status-by-keyword" `
+
+Request
+
+* Headers
+1. Content-Type: application/json
+
+* Parameters
+1. mastodon_instances (array): List of Mastodon instances with their names.
+2. keyword (string): (Required) The search keyword.
+3. access_tokens (array): List of access tokens for each mastodon instance.
+
 ### 3. Status - Most recent by hashtag API
 
 #### Overview
