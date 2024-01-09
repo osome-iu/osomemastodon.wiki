@@ -1,4 +1,4 @@
-# Welcome to the osomemastodon documentation.
+# Welcome to the osomemastodon API documentation.
 
 ## API Documentation
 
