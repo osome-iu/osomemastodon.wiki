@@ -205,6 +205,20 @@ Note
 1. Ensure the provided access_token is a valid Bearer token.
 2. The response includes lists of accounts, statuses, and hashtags. But only get populated accounts as we specifically select it.
 
+#### OSoMe API Endpoint
+The API endpoint facilitates the search for accounts across multiple Mastodon instances using a specified keyword.
+
+ `curl -X POST -H "Content-Type: application/json" -d '{"keyword":"SEARCH_KEYWORD","instances":[{"name":"INSTANCE_1"},{"name":"INSTANCE_2"}]}' "https://osome.iu.edu/tools/mastodon/api/search-accounts-by-keyword" `
+
+Request
+
+* Headers
+1. Content-Type: application/json
+
+* Parameters
+1. instances (array): List of Mastodon instances with their names.
+2. keyword (string): (Required) The search keyword.
+
 
 ### 7. Accounts - Single Account by Id
 
